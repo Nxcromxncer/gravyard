@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "tool": "params",
+    "target": "127.0.0.1",
+    "generated_at": "2026-11-02T02:01:26+0530"
+  },
+  "data": {
+    "urls_with_params": 1,
+    "param_count": 2,
+    "interesting_count": 0,
+    "parameters": [
+      {
+        "parameter": "q",
+        "occurrences": 1,
+        "sample_urls": [
+          "http://127.0.0.1:41761/page?q=hello&lang=en"
+        ],
+        "sample_values": [
+          "hello"
+        ],
+        "interesting": false
+      },
+      {
+        "parameter": "lang",
+        "occurrences": 1,
+        "sample_urls": [
+          "http://127.0.0.1:41761/page?q=hello&lang=en"
+        ],
+        "sample_values": [
+          "en"
+        ],
+        "interesting": false
+      }
+    ],
+    "seed": "http://127.0.0.1:41761/page?q=hello&lang=en",
+    "urls_fetched": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "tool": "tech",
+    "target": "127.0.0.1",
+    "generated_at": "2026-11-02T02:01:26+0530"
+  },
+  "data": {
+    "technologies": [],
+    "exposed_versions": [
+      {
+        "server": "gravyard-crawler-lab/1.0 "
+      }
+    ],
+    "url": "http://127.0.0.1:41761",
+    "generator_meta": "GravySite 1.0"
+  }
+}

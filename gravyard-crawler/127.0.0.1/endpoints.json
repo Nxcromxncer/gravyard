@@ -1,0 +1,139 @@
+{
+  "_meta": {
+    "tool": "endpoints",
+    "target": "127.0.0.1",
+    "generated_at": "2026-11-02T02:01:20+0530"
+  },
+  "data": {
+    "page_url": "http://127.0.0.1:41761",
+    "js_files_analyzed": [
+      "http://127.0.0.1:41761/app.js"
+    ],
+    "endpoints": [
+      {
+        "endpoint": "http://127.0.0.1:41761/api/v1/users",
+        "kind": "api",
+        "sources": [
+          "js:http://127.0.0.1:41761/app.js"
+        ],
+        "count": 2
+      },
+      {
+        "endpoint": "http://127.0.0.1:41761/api/v2/items.json",
+        "kind": "api",
+        "sources": [
+          "js:http://127.0.0.1:41761/app.js"
+        ],
+        "count": 2
+      },
+      {
+        "endpoint": "http://127.0.0.1:41761/about",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "http://127.0.0.1:41761/app.js",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "http://127.0.0.1:41761/contact",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "http://127.0.0.1:41761/feed.xml",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "http://127.0.0.1:41761/internal/admin/panel",
+        "kind": "route",
+        "sources": [
+          "js:http://127.0.0.1:41761/app.js"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "http://127.0.0.1:41761/report.pdf",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "https://cdn.thirdparty.example/analytics.js",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "https://cdn.thirdparty.example/lib.js",
+        "kind": "route",
+        "sources": [
+          "js:http://127.0.0.1:41761/app.js"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "https://external.example/page",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "https://github.com/features",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "https://github.com/lab-admin",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "https://www.linkedin.com/in/lab-person/",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      },
+      {
+        "endpoint": "https://x.com/lab_account",
+        "kind": "route",
+        "sources": [
+          "page:http://127.0.0.1:41761"
+        ],
+        "count": 1
+      }
+    ],
+    "counts": {
+      "api": 2,
+      "route": 13
+    }
+  }
+}

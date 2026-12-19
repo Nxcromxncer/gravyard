@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "tool": "docs",
+    "target": "127.0.0.1",
+    "generated_at": "2026-11-02T02:01:17+0530"
+  },
+  "data": {
+    "seed": "http://127.0.0.1:41761",
+    "pages_fetched": 6,
+    "count": 1,
+    "extensions": {
+      "pdf": 1
+    },
+    "documents": [
+      {
+        "url": "http://127.0.0.1:41761/report.pdf",
+        "ext": "pdf",
+        "source": "http://127.0.0.1:41761/",
+        "link_text": "annual report"
+      }
+    ]
+  }
+}

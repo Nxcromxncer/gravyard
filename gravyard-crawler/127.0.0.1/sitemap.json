@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "tool": "sitemap",
+    "target": "127.0.0.1",
+    "generated_at": "2026-11-02T02:01:23+0530"
+  },
+  "data": {
+    "sitemap_url": "http://127.0.0.1:41761/sitemap.xml",
+    "documents_parsed": 1,
+    "sitemap_indexes": 0,
+    "url_count": 4,
+    "extensions": {
+      "pdf": 1
+    },
+    "latest_lastmod": "2026-01-04",
+    "urls": [
+      {
+        "url": "http://127.0.0.1:41761/",
+        "lastmod": "2026-01-01",
+        "priority": "1.0",
+        "changefreq": ""
+      },
+      {
+        "url": "http://127.0.0.1:41761/about",
+        "lastmod": "2026-01-02",
+        "priority": "",
+        "changefreq": ""
+      },
+      {
+        "url": "http://127.0.0.1:41761/contact",
+        "lastmod": "2026-01-03",
+        "priority": "",
+        "changefreq": ""
+      },
+      {
+        "url": "http://127.0.0.1:41761/report.pdf",
+        "lastmod": "2026-01-04",
+        "priority": "",
+        "changefreq": ""
+      }
+    ],
+    "errors": []
+  }
+}

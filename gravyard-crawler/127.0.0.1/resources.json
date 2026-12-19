@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "tool": "resources",
+    "target": "127.0.0.1",
+    "generated_at": "2026-11-02T02:01:26+0530"
+  },
+  "data": {
+    "page_url": "http://127.0.0.1:41761",
+    "registrable_domain": "127.0.0.1",
+    "origin_count": 2,
+    "third_party_count": 1,
+    "sri_attributes": 0,
+    "crossorigin_attributes": 0,
+    "origins": [
+      {
+        "origin": "127.0.0.1",
+        "first_party": true,
+        "types": {
+          "script": 1,
+          "stylesheet": 1,
+          "image": 1
+        },
+        "resources": [
+          {
+            "type": "script",
+            "url": "http://127.0.0.1:41761/app.js"
+          },
+          {
+            "type": "stylesheet",
+            "url": "http://127.0.0.1:41761/style.css"
+          },
+          {
+            "type": "image",
+            "url": "http://127.0.0.1:41761/logo.png"
+          }
+        ]
+      },
+      {
+        "origin": "cdn.thirdparty.example",
+        "first_party": false,
+        "types": {
+          "script": 1
+        },
+        "resources": [
+          {
+            "type": "script",
+            "url": "https://cdn.thirdparty.example/analytics.js"
+          }
+        ]
+      }
+    ]
+  }
+}

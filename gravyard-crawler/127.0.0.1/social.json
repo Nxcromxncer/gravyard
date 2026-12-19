@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "tool": "social",
+    "target": "127.0.0.1",
+    "generated_at": "2026-11-02T02:01:26+0530"
+  },
+  "data": {
+    "target": "127.0.0.1",
+    "pages_fetched": 5,
+    "count": 3,
+    "handles": [
+      {
+        "platform": "github",
+        "handle": "lab-admin",
+        "url": "https://github.com/lab-admin",
+        "source": "http://127.0.0.1:41761/"
+      },
+      {
+        "platform": "x",
+        "handle": "lab_account",
+        "url": "https://x.com/lab_account",
+        "source": "http://127.0.0.1:41761/"
+      },
+      {
+        "platform": "linkedin",
+        "handle": "lab-person",
+        "url": "https://www.linkedin.com/in/lab-person/",
+        "source": "http://127.0.0.1:41761/"
+      }
+    ]
+  }
+}
